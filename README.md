@@ -5,14 +5,14 @@
 ![Status](https://img.shields.io/badge/Status-Complete-success)
 
 ## Table of Contents
-1. [Executive Summary](#-executive-summary)
-2. [Business Problem](#-business-problem)
-3. [Data Overview & Strategy](#-data-overview--strategy)
-4. [Exploratory Data Analysis (EDA)](#-exploratory-data-analysis-eda)
-5. [Feature Engineering & Preprocessing](#-feature-engineering--preprocessing)
-6. [Modeling & Evaluation](#-modeling--evaluation)
-7. [Business Impact Analysis](#-business-impact-analysis)
-8. [Installation & Usage](#-installation--usage)
+1. [Executive Summary](#executive-summary)
+2. [Business Problem](#business-problem)
+3. [Data Overview & Strategy](#data-overview--strategy)
+4. [Exploratory Data Analysis (EDA)](#exploratory-data-analysis-eda)
+5. [Feature Engineering & Preprocessing](#feature-engineering--preprocessing)
+6. [Modeling & Evaluation](#modeling--evaluation)
+7. [Business Impact Analysis](#business-impact-analysis)
+8. [Installation & Usage](#installation--usage)
 
 ---
 
