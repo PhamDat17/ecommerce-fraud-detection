@@ -27,6 +27,7 @@ This project built an end-to-end machine learning pipeline to detect fraudulent 
 * **User Experience:** Achieved an ultra-low **Insult Rate of 0.28%** (blocking fewer than 3 in 1,000 legitimate users).
 
 ![Financial Impact](images/money_slide.png)
+
 *(Figure 1: Financial Impact Analysis. The Hybrid System significantly reduces the losses compared to the baseline.)*
 
 ---
